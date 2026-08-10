@@ -19,7 +19,7 @@
     {
       "binding": "DB",
       "database_name": "benjiisworld-guestbook",
-      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+			"database_id": "d2d47bc4-0278-4145-8371-b53c6a22cecd"
     }
   ]
 }
